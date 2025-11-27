@@ -1,0 +1,45 @@
+/* =================================
+   CSS RESET
+   ================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =================================
+   BASE STYLES (Mobile First)
+   ================================= */
+
+
+
+/* =================================
+   TABLET STYLES (768px and up)
+   ================================= */
+@media (min-width: 768px) {
+    
+}
+
+/* =================================
+   DESKTOP STYLES (1024px and up)
+   ================================= */
+@media (min-width: 1024px) {
+    
+}
+
+/* =================================
+   EXTRA LARGE STYLES (1280px and up)
+   ================================= */
+@media (min-width: 1280px) {
+    
+}
